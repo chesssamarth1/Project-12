@@ -1,0 +1,42 @@
+h1 {
+    color: darkblue;
+  }
+
+* {
+  font-size: 16px;
+}
+body {
+  background-color: lightyellow;
+}
+
+h1 {
+  color: darkblue;
+}
+
+p {
+  color: dimgray;
+}
+
+cartoon-card {
+  background-color: lightcyan;
+}
+
+.cartoon1 {
+  color:darkgreen;
+  font-weight: bold;
+}
+
+.cartoon2 {
+  color:lightblue;
+  font-weight: bold;
+}
+
+.cartoon3 {
+  color:red;
+  font-weight: bold;
+}
+
+.cartoon4 {
+  color: orange;
+  font-weight: bold;
+}
